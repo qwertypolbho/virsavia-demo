@@ -1,0 +1,6 @@
+# Вирсавия — правила для поисковых роботов.
+# domain-placeholder: сайт пока использует домен-заглушку https://example.ru; после покупки домена запустите scripts/set-domain.ps1 -Domain ваш-домен.ru — адрес в Sitemap заменится, а эта строка удалится (см. DEPLOY.md).
+User-agent: *
+Allow: /
+
+Sitemap: https://example.ru/sitemap.xml

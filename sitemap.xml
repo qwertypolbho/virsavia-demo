@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Вирсавия — карта сайта: главная и 8 страниц услуг. domain-placeholder: адреса заданы от домена-заглушки https://example.ru; после покупки домена запустите scripts/set-domain.ps1 -Domain ваш-домен.ru — адреса заменятся, а этот комментарий удалится (см. DEPLOY.md). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.ru/</loc>
+  </url>
+  <url>
+    <loc>https://example.ru/psiholog.html</loc>
+  </url>
+  <url>
+    <loc>https://example.ru/massage-chashi.html</loc>
+  </url>
+  <url>
+    <loc>https://example.ru/meditaciya-chashi.html</loc>
+  </url>
+  <url>
+    <loc>https://example.ru/hatha-yoga.html</loc>
+  </url>
+  <url>
+    <loc>https://example.ru/zaryadka-dolgoletie.html</loc>
+  </url>
+  <url>
+    <loc>https://example.ru/atmasatsang.html</loc>
+  </url>
+  <url>
+    <loc>https://example.ru/master-klass-celitel.html</loc>
+  </url>
+  <url>
+    <loc>https://example.ru/transformationnye-igry.html</loc>
+  </url>
+</urlset>
